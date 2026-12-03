@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Fizha's Heaven</title>
+  <meta name="description" content="Explore detailed product craftsmanship, materials, sizing, and direct WhatsApp ordering at Fizha's Heaven.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: '#F8E8F3',
+            'soft-pink': '#E4B3D8',
+            'deep-pink': '#B95FA5',
+            'deep-pink-dark': '#944083',
+            ink: '#111111',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-blush text-ink font-sans antialiased">
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="py-10 sm:py-14 bg-blush-soft">
+      <div id="product-detail-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+    </section>
+
+    <section id="related-products-section" class="py-14 sm:py-16 bg-white border-t border-soft-pink/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9 reveal">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-deep-pink-dark mb-2">You May Also Love</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Related Pieces</h2>
+          </div>
+          <a href="shop.html" class="text-xs sm:text-sm font-semibold text-deep-pink-dark hover:underline">
+            Browse Full Shop &rarr;
+          </a>
+        </div>
+        <div id="related-products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

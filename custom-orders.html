@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Orders | Fizha's Heaven</title>
+  <meta name="description" content="Request bespoke custom beaded bags and floral jewelry tailored to your outfit colors and occasion at Fizha's Heaven.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: '#F8E8F3',
+            'soft-pink': '#E4B3D8',
+            'deep-pink': '#B95FA5',
+            'deep-pink-dark': '#944083',
+            ink: '#111111',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-blush text-ink font-sans antialiased">
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Header Banner -->
+    <section class="bg-watercolor-hero border-b border-soft-pink/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 text-center reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-deep-pink-dark mb-2">Bespoke Studio Creations</p>
+        <h1 class="font-serif text-4xl sm:text-5xl font-semibold text-ink">Custom Orders</h1>
+        <p class="text-sm sm:text-base text-ink/75 max-w-2xl mx-auto mt-3">
+          Dreaming of a custom pearl bag or floral jewelry set dyed and detailed to match your outfit? Share your idea below and we will craft it exclusively for you.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4-Step Process -->
+    <section class="py-12 sm:py-16 bg-white border-b border-soft-pink/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-deep-pink-dark mb-2">How It Works</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">4 Simple Steps to Your Custom Piece</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+          <article class="rounded-3xl bg-blush/70 border border-soft-pink/50 p-6 space-y-3 reveal">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-deep-pink text-white font-serif text-xl font-semibold">1</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink">Share Idea</h3>
+            <p class="text-sm text-ink/75 leading-relaxed">Tell us your preferred product type, shade palette, occasion, or share an inspiration photo.</p>
+          </article>
+
+          <article class="rounded-3xl bg-blush/70 border border-soft-pink/50 p-6 space-y-3 reveal reveal-delay-1">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-deep-pink text-white font-serif text-xl font-semibold">2</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink">Confirm Price</h3>
+            <p class="text-sm text-ink/75 leading-relaxed">We discuss sizing, bead or bloom details, and share a clear quote and timeline on WhatsApp.</p>
+          </article>
+
+          <article class="rounded-3xl bg-blush/70 border border-soft-pink/50 p-6 space-y-3 reveal reveal-delay-2">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-deep-pink text-white font-serif text-xl font-semibold">3</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink">We Make It</h3>
+            <p class="text-sm text-ink/75 leading-relaxed">Our artisans handcraft your custom piece bead by bead and bloom by bloom with love.</p>
+          </article>
+
+          <article class="rounded-3xl bg-blush/70 border border-soft-pink/50 p-6 space-y-3 reveal reveal-delay-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-deep-pink text-white font-serif text-xl font-semibold">4</span>
+            <h3 class="font-serif text-2xl font-semibold text-ink">We Deliver</h3>
+            <p class="text-sm text-ink/75 leading-relaxed">Your finished piece is carefully boxed and shipped to your doorstep anywhere in the world.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Order Request Form -->
+    <section class="py-12 sm:py-16 bg-blush-soft">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="bg-white rounded-3xl border border-soft-pink/55 shadow-sm p-6 sm:p-10">
+          <div class="mb-7">
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Start Your Custom Request</h2>
+            <p class="text-sm text-ink/70 mt-1.5">Submitting this form prepares your details and opens WhatsApp so we can finalize your design together.</p>
+          </div>
+
+          <form id="custom-order-form" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="co-name" class="block text-xs font-semibold uppercase tracking-wider text-ink/75 mb-2">Your Name *</label>
+                <input id="co-name" name="name" type="text" required placeholder="e.g. Ayesha Khan" class="w-full rounded-2xl border border-soft-pink/70 bg-blush/35 px-4 py-3 text-sm text-ink placeholder:text-ink/45 focus:outline-none focus:ring-2 focus:ring-deep-pink focus:bg-white transition-colors">
+              </div>
+
+              <div>
+                <label for="co-phone" class="block text-xs font-semibold uppercase tracking-wider text-ink/75 mb-2">Phone / WhatsApp Number *</label>
+                <input id="co-phone" name="phone" type="tel" required placeholder="e.g. 0300 1234567" class="w-full rounded-2xl border border-soft-pink/70 bg-blush/35 px-4 py-3 text-sm text-ink placeholder:text-ink/45 focus:outline-none focus:ring-2 focus:ring-deep-pink focus:bg-white transition-colors">
+              </div>
+            </div>
+
+            <div>
+              <label for="co-type" class="block text-xs font-semibold uppercase tracking-wider text-ink/75 mb-2">Product Type</label>
+              <select id="co-type" name="productType" class="w-full rounded-2xl border border-soft-pink/70 bg-blush/35 px-4 py-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-deep-pink focus:bg-white transition-colors">
+                <option value="Bag">Bag</option>
+                <option value="Jewelry">Jewelry</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="co-description" class="block text-xs font-semibold uppercase tracking-wider text-ink/75 mb-2">Design &amp; Color Description *</label>
+              <textarea id="co-description" name="description" rows="4" required placeholder="Share your outfit colors, size preference, bead/floral style, event date, and delivery city/country..." class="w-full rounded-2xl border border-soft-pink/70 bg-blush/35 px-4 py-3 text-sm text-ink placeholder:text-ink/45 focus:outline-none focus:ring-2 focus:ring-deep-pink focus:bg-white transition-colors"></textarea>
+            </div>
+
+            <div>
+              <label for="co-image" class="block text-xs font-semibold uppercase tracking-wider text-ink/75 mb-2">Optional Reference Image</label>
+              <div class="rounded-2xl border border-dashed border-deep-pink/50 bg-blush/40 p-4 text-center">
+                <input id="co-image" name="referenceImage" type="file" accept="image/*" class="block w-full text-xs text-ink/75 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-deep-pink file:text-white hover:file:bg-deep-pink-dark cursor-pointer">
+                <p class="text-[11px] text-ink/60 mt-2">Select an inspiration photo to preview here (you can attach it directly once WhatsApp opens).</p>
+              </div>
+              <div id="co-image-preview-wrap" class="hidden mt-3 p-3 rounded-2xl bg-blush border border-soft-pink/60">
+                <div class="flex items-center gap-3">
+                  <img id="co-image-preview" src="assets/images/logo.png" alt="Custom order reference photo preview" loading="lazy" class="w-14 h-14 rounded-xl object-cover bg-white border border-soft-pink/50">
+                  <div class="text-xs">
+                    <p class="font-semibold text-ink">Selected Reference:</p>
+                    <p id="co-image-name" class="text-deep-pink-dark break-all"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="co-form-error" role="alert" class="hidden rounded-2xl bg-red-50 border border-red-200 px-4 py-3 text-xs sm:text-sm text-red-700"></div>
+            <div id="co-form-success" role="status" class="hidden rounded-2xl bg-blush border border-deep-pink/40 px-4 py-3.5 text-sm"></div>
+
+            <button type="submit" class="boutique-btn w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-deep-pink hover:bg-deep-pink-dark text-white text-sm sm:text-base font-semibold py-3.5 px-6 shadow-md">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.88 1.65 5.52L2.5 22l4.6-1.13A9.97 9.97 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.77 14.12c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.12-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .41.01.58.02.19.01.44-.07.69.53.26.62.88 2.15.96 2.31.08.16.13.34.03.54-.1.2-.15.33-.3.51-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.08 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.08.18-.21.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg>
+              <span>Send Custom Order on WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Fizha's Heaven</title>
+  <meta name="description" content="Shop handmade beaded bags and floral jewelry from Fizha's Heaven. Filter by category, price, and style with worldwide shipping.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: '#F8E8F3',
+            'soft-pink': '#E4B3D8',
+            'deep-pink': '#B95FA5',
+            'deep-pink-dark': '#944083',
+            ink: '#111111',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-blush text-ink font-sans antialiased">
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Shop Page Header -->
+    <section class="bg-watercolor-hero border-b border-soft-pink/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 text-center reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-deep-pink-dark mb-2">Fizha's Heaven Boutique</p>
+        <h1 class="font-serif text-4xl sm:text-5xl font-semibold text-ink">Shop Collection</h1>
+        <p class="text-sm sm:text-base text-ink/75 max-w-xl mx-auto mt-3">
+          Handcrafted custom bags and floral jewelry, made with love and shipped worldwide.
+        </p>
+      </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="py-10 sm:py-14 bg-blush-soft">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Mobile Drawer Backdrop -->
+        <div id="shop-filter-backdrop" class="hidden fixed inset-0 z-40 bg-ink/40 modal-overlay lg:hidden" aria-hidden="true"></div>
+
+        <div class="flex flex-col lg:flex-row gap-8 items-start">
+          <!-- Desktop Sidebar & Mobile Slide-In Drawer -->
+          <aside id="shop-filter-drawer" class="fixed inset-y-0 left-0 z-50 w-72 bg-white p-6 shadow-2xl border-r border-soft-pink/50 transform -translate-x-full transition-transform duration-300 overflow-y-auto lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:rounded-3xl lg:border lg:shadow-sm lg:sticky lg:top-24" aria-label="Product filters">
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-soft-pink/40 lg:hidden">
+              <h2 class="font-serif text-2xl font-semibold text-ink">Filters</h2>
+              <button type="button" id="close-shop-filters" class="w-9 h-9 rounded-full bg-blush flex items-center justify-center text-ink" aria-label="Close filters">
+                &times;
+              </button>
+            </div>
+
+            <div class="space-y-7">
+              <div>
+                <h2 class="hidden lg:block font-serif text-2xl font-semibold text-ink mb-4">Filter Pieces</h2>
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-deep-pink-dark mb-3">Category</h3>
+                <div class="space-y-2.5">
+                  <label class="flex items-center gap-3 text-sm text-ink cursor-pointer select-none">
+                    <input type="checkbox" name="shop-category" value="Bags" class="w-4 h-4 rounded accent-[#B95FA5] border-soft-pink">
+                    <span>Bags</span>
+                  </label>
+                  <label class="flex items-center gap-3 text-sm text-ink cursor-pointer select-none">
+                    <input type="checkbox" name="shop-category" value="Jewelry" class="w-4 h-4 rounded accent-[#B95FA5] border-soft-pink">
+                    <span>Jewelry</span>
+                  </label>
+                  <label class="flex items-center gap-3 text-sm text-ink cursor-pointer select-none">
+                    <input type="checkbox" name="shop-category" value="Flowers" class="w-4 h-4 rounded accent-[#B95FA5] border-soft-pink">
+                    <span>Flowers</span>
+                  </label>
+                  <label class="flex items-center gap-3 text-sm text-ink cursor-pointer select-none">
+                    <input type="checkbox" name="shop-category" value="Accessories" class="w-4 h-4 rounded accent-[#B95FA5] border-soft-pink">
+                    <span>Accessories</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-soft-pink/35">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-deep-pink-dark mb-3">Color</h3>
+                <div id="shop-color-filters" class="grid grid-cols-4 gap-x-2 gap-y-3" role="group" aria-label="Filter by color"></div>
+              </div>
+
+              <div class="pt-5 border-t border-soft-pink/35">
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="text-xs font-semibold uppercase tracking-wider text-deep-pink-dark">Max Price</h3>
+                  <span id="shop-price-value" class="text-xs font-semibold text-ink">Up to Rs. 6,500</span>
+                </div>
+                <input id="shop-price-range" type="range" min="1500" max="6500" step="100" value="6500" class="range-slider" aria-label="Maximum price filter">
+                <div class="flex items-center justify-between text-[11px] text-ink/60 mt-2">
+                  <span id="shop-price-min-label">Rs. 1,500</span>
+                  <span id="shop-price-max-label">Rs. 6,500</span>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-soft-pink/35 space-y-3">
+                <button type="button" data-reset-filters class="w-full rounded-full border border-soft-pink hover:bg-blush text-ink text-xs font-semibold py-2.5 px-4 transition-colors">
+                  Clear all
+                </button>
+                <div class="rounded-2xl bg-blush p-4 text-xs text-ink/75 space-y-2">
+                  <p class="font-semibold text-ink">Need a specific shade?</p>
+                  <p>Every piece can be customized to match your outfit.</p>
+                  <a href="custom-orders.html" class="inline-block font-semibold text-deep-pink-dark hover:underline">Request Custom Order &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Product Results Area -->
+          <div class="flex-1 w-full">
+            <!-- Toolbar -->
+            <div class="bg-white rounded-2xl border border-soft-pink/45 px-4 sm:px-5 py-3.5 mb-6 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+              <div class="flex items-center gap-3">
+                <button type="button" id="open-shop-filters" class="lg:hidden inline-flex items-center gap-2 rounded-full bg-blush hover:bg-soft-pink/50 text-ink text-xs font-semibold px-4 py-2 border border-soft-pink/60 transition-colors">
+                  <svg class="w-4 h-4 text-deep-pink-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+                  <span>Filters</span>
+                </button>
+                <p id="shop-results-count" class="text-xs sm:text-sm font-medium text-ink/75">Showing 30 products</p>
+              </div>
+
+              <div class="flex items-center gap-2.5 ml-auto">
+                <label for="shop-sort-select" class="text-xs font-medium text-ink/65 hidden sm:inline">Sort by:</label>
+                <select id="shop-sort-select" class="rounded-full border border-soft-pink/60 bg-blush/50 text-ink text-xs sm:text-sm font-medium px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-deep-pink">
+                  <option value="newest">Newest</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- 2 cols mobile, 3 tablet, 4 desktop -->
+            <div id="shop-products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5"></div>
+
+            <!-- Empty State -->
+            <div id="shop-empty-state" class="hidden bg-white rounded-3xl border border-soft-pink/50 p-10 sm:p-14 text-center space-y-4">
+              <div class="w-14 h-14 mx-auto rounded-full bg-blush flex items-center justify-center text-deep-pink-dark font-serif text-2xl font-semibold">FH</div>
+              <h2 class="font-serif text-3xl font-semibold text-ink">No products found</h2>
+              <p class="text-sm text-ink/70 max-w-md mx-auto">
+                No pieces match your current search, color, category, or price selection. Try adjusting your filters.
+              </p>
+              <button type="button" data-reset-filters class="boutique-btn inline-flex items-center justify-center rounded-full bg-deep-pink hover:bg-deep-pink-dark text-white text-xs sm:text-sm font-semibold px-6 py-2.5">
+                Clear all
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

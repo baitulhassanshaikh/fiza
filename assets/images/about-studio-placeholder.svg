@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" width="800" height="920" role="img" aria-label="Fizha&apos;s Heaven Atelier Placeholder">
+  <defs>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF7FB"/>
+      <stop offset="50%" stop-color="#F8E8F3"/>
+      <stop offset="100%" stop-color="#EAC5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="920" rx="36" fill="url(#studioBg)"/>
+  <rect x="32" y="32" width="736" height="856" rx="28" fill="none" stroke="#B95FA5" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="400" cy="360" r="200" fill="#FFFFFF" fill-opacity="0.65"/>
+  <circle cx="400" cy="360" r="168" fill="none" stroke="#B95FA5" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <g transform="translate(400,360)" fill="#E4B3D8" fill-opacity="0.55" stroke="#B95FA5" stroke-width="1.6">
+    <ellipse cx="0" cy="-42" rx="24" ry="40"/>
+    <ellipse cx="40" cy="-13" rx="24" ry="40" transform="rotate(72 40 -13)"/>
+    <ellipse cx="25" cy="34" rx="24" ry="40" transform="rotate(144 25 34)"/>
+    <ellipse cx="-25" cy="34" rx="24" ry="40" transform="rotate(216 -25 34)"/>
+    <ellipse cx="-40" cy="-13" rx="24" ry="40" transform="rotate(288 -40 -13)"/>
+    <circle cx="0" cy="0" r="18" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="7" fill="#B95FA5"/>
+  </g>
+  <text x="400" y="640" text-anchor="middle" font-family="Georgia, 'Cormorant Garamond', serif" font-size="42" font-weight="600" fill="#111111">Fizha&apos;s Heaven Atelier</text>
+  <text x="400" y="692" text-anchor="middle" font-family="Arial, 'Montserrat', sans-serif" font-size="16" letter-spacing="3.5" fill="#964283">FOUNDER &amp; STUDIO PHOTO PLACEHOLDER</text>
+  <text x="400" y="742" text-anchor="middle" font-family="Arial, 'Montserrat', sans-serif" font-size="14" fill="#555555">Replace with your studio or portrait photo</text>
+</svg>

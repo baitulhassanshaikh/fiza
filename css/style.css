@@ -1,0 +1,270 @@
+/* Fizha's Heaven — Custom Boutique Styles */
+
+:root {
+  --color-blush: #F8E8F3;
+  --color-soft-accent: #E4B3D8;
+  --color-deep-pink: #B95FA5;
+  --color-deep-pink-dark: #944083;
+  --color-ink: #111111;
+  --color-white: #FFFFFF;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-blush);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  animation: pageFadeIn 0.45s ease-out both;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background-color: var(--color-soft-accent);
+  color: var(--color-ink);
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Soft Watercolor & Floral Gradient Accents */
+.bg-watercolor-hero {
+  background-color: #F8E8F3;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(228, 179, 216, 0.55) 0%, rgba(228, 179, 216, 0) 45%),
+    radial-gradient(circle at 88% 16%, rgba(185, 95, 165, 0.16) 0%, rgba(185, 95, 165, 0) 42%),
+    radial-gradient(circle at 82% 85%, rgba(228, 179, 216, 0.48) 0%, rgba(228, 179, 216, 0) 46%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.72) 0%, rgba(248, 232, 243, 0.9) 100%);
+}
+
+.bg-watercolor-band {
+  background-color: #FDF7FB;
+  background-image:
+    radial-gradient(circle at 8% 50%, rgba(228, 179, 216, 0.35) 0%, rgba(228, 179, 216, 0) 40%),
+    radial-gradient(circle at 92% 45%, rgba(185, 95, 165, 0.12) 0%, rgba(185, 95, 165, 0) 38%);
+}
+
+.bg-blush-soft {
+  background-color: #FCF5FA;
+}
+
+/* Sticky Navbar Scroll Transition */
+.site-navbar {
+  background-color: rgba(248, 232, 243, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease, border-color 0.3s ease;
+  border-bottom: 1px solid rgba(228, 179, 216, 0.35);
+}
+
+.site-navbar.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 10px 30px -12px rgba(17, 17, 17, 0.12);
+  border-bottom-color: rgba(228, 179, 216, 0.55);
+}
+
+.site-navbar .nav-inner {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  transition: padding 0.3s ease;
+}
+
+.site-navbar.is-scrolled .nav-inner {
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.site-navbar .nav-logo {
+  width: 2.85rem;
+  height: 2.85rem;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.site-navbar.is-scrolled .nav-logo {
+  width: 2.35rem;
+  height: 2.35rem;
+}
+
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--color-deep-pink);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Cards & Interactive Surfaces */
+.boutique-card {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+.boutique-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -16px rgba(148, 64, 131, 0.22);
+  border-color: rgba(185, 95, 165, 0.45);
+}
+
+.boutique-card-image {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.boutique-card:hover .boutique-card-image {
+  transform: scale(1.035);
+}
+
+.boutique-btn {
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.boutique-btn:hover {
+  transform: translateY(-1px);
+}
+
+.boutique-btn:active {
+  transform: translateY(0);
+}
+
+/* Scroll Reveal Animation (progressive enhancement) */
+html.js-animations .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js-animations .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html.js-animations .reveal-delay-1 {
+  transition-delay: 0.08s;
+}
+
+html.js-animations .reveal-delay-2 {
+  transition-delay: 0.16s;
+}
+
+html.js-animations .reveal-delay-3 {
+  transition-delay: 0.24s;
+}
+
+/* Custom Range Slider */
+.range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--color-deep-pink) 0%, var(--color-soft-accent) 100%);
+  outline: none;
+}
+
+.range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--color-deep-pink);
+  border: 2.5px solid var(--color-white);
+  box-shadow: 0 2px 6px rgba(17, 17, 17, 0.22);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.range-slider::-webkit-slider-thumb:hover {
+  background: var(--color-deep-pink-dark);
+  transform: scale(1.1);
+}
+
+.range-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--color-deep-pink);
+  border: 2.5px solid var(--color-white);
+  box-shadow: 0 2px 6px rgba(17, 17, 17, 0.22);
+  cursor: pointer;
+}
+
+/* Modal & Drawer Backdrop */
+.modal-overlay {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Color Filter Swatches */
+.color-swatch-btn {
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.color-swatch-btn:hover {
+  transform: scale(1.06);
+}
+
+.color-swatch-btn.is-selected {
+  box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px var(--color-deep-pink);
+}
+
+/* Search Dropdown */
+.search-results-dropdown {
+  box-shadow: 0 18px 40px -12px rgba(17, 17, 17, 0.18);
+}
+
+/* Soft Pink Image Fallback Box */
+.img-fallback-box {
+  background: linear-gradient(145deg, #FDF6FA 0%, #F8E8F3 52%, #EED0E7 100%);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  html.js-animations .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
